@@ -1,4 +1,5 @@
-import FullStackLogo from "../components/icons/fullstack.logo";
+import "../styles/main.scss";
+import Header from "../components/headers/header";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -9,6 +10,9 @@ document.addEventListener("DOMContentLoaded" , () => {
     const logo = document.getElementById("logo") as HTMLImageElement;
     logo.onanimationend = () => {
         root.classList.remove("root-flexible")
-        root.innerHTML = FullStackLogo(); 
+        root.innerHTML = (`
+            ${Header()}
+            
+        `) 
     };
 });

@@ -1,0 +1,104 @@
+.header {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    &__langSelect {
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #DBE2ED;
+        color:#0B5F94;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s ease;
+
+        &:hover {
+            border: 1px solid #0B5F94;
+        }
+
+        &:focus {
+            border: 1px solid #0B5F94;
+            outline: 1px solid #0B5F94;
+            outline-offset: 2.5px;
+        }
+    }
+
+    &__contact {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__logo {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+
+        &__name {
+            color: black;
+            font-weight: 600;
+        }
+
+        &__preName {
+            color: #0B5F94;
+        }
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 10px;
+
+        &__items {
+            list-style: none;
+            cursor: pointer;
+            padding:10px;
+            transition: 0.3s ease;
+            border-radius: 8px;
+            color: rgb(104, 104, 104);
+
+            &:hover {
+                background: #EAF6FD;
+                color: #0B5F94;
+            }
+        }
+    }
+
+    &__getInTouchBtn {
+        background: #EAF6FD;
+        border: 1px solid #DBE2ED;
+        border-radius: 8px;
+        padding:10px;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.3s ease;
+
+        &:hover {
+            background: #fff;
+            border: 1px solid #0B5F94;
+        }
+
+        &__title {
+            color: #0B5F94;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        &__icon {
+            color: #0B5F94;
+            font-weight: 500;
+            font-size: 16px;
+        }
+    }
+}
+
+.img {
+    height: 100px;
+    width: 100px;
+}
