@@ -1,0 +1,42 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#root {
+    height: 100dvh;
+    height: 100vh;
+}
+
+.root-flexible {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo {
+    height: 400px; 
+    width: 400px;
+    animation-duration: 2s;
+    animation-timing-function:ease-out;
+    animation-name: refreshing;
+    animation-iteration-count: 1;
+}
+
+@keyframes refreshing {
+    0% {
+      scale: 0.7;
+      opacity: 0;
+    }
+   
+    50% {
+        scale: 1;
+        opacity: 1;
+    }
+
+    100% {
+        scale: 1;
+        opacity: 1;
+    }
+}
