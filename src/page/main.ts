@@ -10,7 +10,7 @@ const root = document.getElementById("root") as HTMLDivElement ;
 // loading the icon effect and rendering the components:
 document.addEventListener("DOMContentLoaded" , () => {
     root.classList.add("root-flexible")
-    root.innerHTML = '<img id="logo" src="./src/assets/img/full-stack.png">';
+    root.innerHTML = '<img id="logo" src="./src/assets/img/full-stack.png" alt="icon">';
 
     const logo = document.getElementById("logo") as HTMLImageElement;
     logo.onanimationend = () => {

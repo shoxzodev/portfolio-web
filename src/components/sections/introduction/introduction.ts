@@ -66,7 +66,7 @@ function Introduction() {
                     </div>
                 </div>
                 <div class="${style.introduction__left}">
-                    <img id="portfolio-img" class="${style.introduction__img}" src="src/assets/img/portfolio.png" />
+                    <img id="portfolio-img" class="${style.introduction__img}" src="./src/assets/img/portfolio.png" />
                 </div>
                </div>
             </section>
