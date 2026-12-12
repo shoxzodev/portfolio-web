@@ -1,0 +1,84 @@
+import lists from "../../database/headerList";
+import FullStackLogo from "../icons/fullstack.logo";
+import GitHub from "../icons/github.logo";
+import style from "./Footer.module.scss";
+
+function Footer() {
+    const odd = lists.map( (item , index) => {
+        if( (index + 1) % 2 !== 0 ) {
+            return (
+                `
+                    <li>${item}</li>
+                `
+            )
+        }
+    }).join("");
+
+    const even = lists.map( (item , index) => {
+        if( (index + 1) % 2 == 0 ) {
+            return (
+                `
+                    <li>${item}</li>
+                `
+            )
+        }
+    }).join("");
+
+    return (
+    `
+        <footer class="${style.footer} container">
+            <div class="${style.footer__top}">
+                <div class="${style.footer__top__logo}">
+                <div class="${style.footer__top__logo__wrapper}">
+                    ${FullStackLogo()}
+                    <span class="${style.footer__top__name}">
+                        FULL
+                        <span class="${style.footer__top__preName}">STACK</span>
+                    </span>
+                </div>
+                    <h6 class="${style.footer__top__lists__title} ${style.footer__top__logo__name}">Full-Stack Developer</h6>
+                    <p class="${style.footer__top__texts}">
+                        Building digital products from frontend to 
+                        <span>backend.<span>
+                    </p>
+                </div>
+                <div class="${style.footer__top__lists}">
+                    <h6 class="${style.footer__top__lists__title}">Explore</h6>
+                    <div class="${style.footer__top__lists__wrapper}">
+                        <ul>
+                            ${odd}
+                        </ul>
+                        <ul>
+                            ${even}
+                        </ul>
+                    </div>
+                </div>
+                <div class="${style.footer__top__socialMedia}">
+                    <h6 class="${style.footer__top__lists__title}">
+                        Connect
+                    </h6>
+                    <div class="${style.footer__top__socialMedia__wrapper}">
+                        <button class="${style.footer__top__socialMedia__app} ${style.footer__top__socialMedia__app__differ}">
+                            ${GitHub()}
+                        </button>
+
+                        <button class="${style.footer__top__socialMedia__app}">
+                            in
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="${style.footer__bottom}">
+                <p class="${style.footer__bottom__title}">
+                    © 2026 SD. All rights reserved.
+                <p>
+                <p class="${style.footer__bottom__title}">
+                    Designed & Developed with passion.
+                </p>
+            </div>
+        </footer>
+    `);
+};
+
+export default Footer;

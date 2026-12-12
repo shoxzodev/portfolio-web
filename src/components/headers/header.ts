@@ -44,15 +44,27 @@ function Header() {
                         </span>
 
                         <span class="material-symbols-outlined ${style.header__getInTouchBtn__icon}">mail</span>
-                        </button>
+                    </button>
+
+                    <button id="menuBtn" class="menuBtn close">
+                        <i class="bi bi-list"></i>
+                    </button>
                 </div>
+
+                <ul id="list" class="dropList dropList__close">
+                    ${render}
+                    <button class="${style.header__getInTouchBtn} ${style.header__getInTouchBtn__tablet}">
+                        <span class="${style.header__getInTouchBtn__title}">
+                            Get in touch
+                        </span>
+
+                        <span class="material-symbols-outlined ${style.header__getInTouchBtn__icon}">mail</span>
+                    </button>
+                </ul>
+
             </header>
         `
     )
 }
 
 export default Header;
-
-
-// <i class="fa-slab-press fa-regular fa-envelope ${style.header__getInTouchBtn__icon}"></i>
-// <span class="material-symbols-outlined">mail</span>

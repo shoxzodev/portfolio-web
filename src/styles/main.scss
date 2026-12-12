@@ -1,3 +1,6 @@
+@use "../styles/base/base" as colors;
+@use "../styles/breakpoints/breakpoints" as *;
+
 * {
     padding: 0;
     margin: 0;
@@ -27,8 +30,15 @@
 
 .container {
     width: 100%;
-    max-width: 100%;
     padding: 10px 50px;
+
+    @include tablet {
+        padding: 10px 30px;    
+    }
+
+    @include mobile {
+        padding: 10px 15px;
+    }
 }
 
 @keyframes refreshing {
@@ -45,5 +55,43 @@
     100% {
         scale: 1;
         opacity: 1;
+    }
+}
+
+
+// btn feature:
+.menuBtn {
+    border: 1px solid colors.$color-primary-light;
+    border-radius: 8px;
+    padding:10px;
+    background: transparent;
+    cursor: pointer;
+    display: none;
+
+    @include tablet {
+        display: block;
+    }
+}
+
+.dropList {
+    flex-direction: column;
+    position: absolute;
+    bottom: -277px;
+    width: 100%;
+    left: 0;
+    background: colors.$color-white;
+    padding:10px 20px;
+    gap: 5px;
+
+    @include mobile {
+        bottom: -320px;
+    }
+
+    &__open {
+        display: flex;
+    }
+
+    &__close {
+        display: none;
     }
 }
