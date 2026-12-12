@@ -2,6 +2,7 @@ import "../styles/main.scss";
 import Header from "../components/headers/header";
 import Footer from "../components/footer/footer";
 import headerFeature from "../components/headers/header.feature";
+import Introduction from "../components/sections/introduction/introduction";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -16,10 +17,16 @@ document.addEventListener("DOMContentLoaded" , () => {
         root.classList.remove("root-flexible")
         root.innerHTML = (`
             ${Header()}
-            ${Footer()}  
+            ${Introduction()}  
+            ${Footer()}
         `);
 
         // all features:
         headerFeature();
+        introductionFeature();
     };
 });
+
+function introductionFeature() {
+    
+};

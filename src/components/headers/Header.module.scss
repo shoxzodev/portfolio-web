@@ -2,13 +2,19 @@
 @use "../../styles/breakpoints/breakpoints" as *;
 
 .header {
-    background: colors.$color-white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: relative;
     border-bottom: 1px solid rgb(214, 214, 255);
-    
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    &__position {
+        position: relative;
+        background: colors.$color-white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
     &__langSelect {
         padding: 10px;
         border-radius: 8px;

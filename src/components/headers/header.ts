@@ -14,7 +14,8 @@ function Header() {
 
     return (
         `
-            <header class="container ${style.header}">
+            <header class="${style.header}">
+              <div class="${style.header__position} container">
                 <div class="${style.header__logo}">
                     ${FullStackLogo()}
                 
@@ -61,7 +62,7 @@ function Header() {
                         <span class="material-symbols-outlined ${style.header__getInTouchBtn__icon}">mail</span>
                     </button>
                 </ul>
-
+              </div>
             </header>
         `
     )
