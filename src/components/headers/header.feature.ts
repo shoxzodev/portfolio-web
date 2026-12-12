@@ -2,7 +2,7 @@ function headerFeature() {
     const menuBtn = document.getElementById("menuBtn") as HTMLButtonElement;
     const list = document.getElementById("list") as HTMLUListElement;
     
-    menuBtn!.onclick = (e:MouseEvent) => {
+    menuBtn!.onclick = () => {
         const status = menuBtn.classList.contains("open") ? "close" : "open";
         status == "open" ?  menuBtn.classList.replace("close" , "open") :  menuBtn.classList.replace("open" , "close");
         menuBtn.innerHTML = status == "open" ? '<i class="bi bi-x"></i>' : '<i class="bi bi-list"></i>';
