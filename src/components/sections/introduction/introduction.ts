@@ -2,7 +2,7 @@ import style from "./introduction.module.scss";
 import GitHub from "../../icons/github.logo";
 
 function Introduction() {
-    return (
+    return ( 
         `
             <section class="container ${style.introduction}">
                <button class="${style.introduction__btn}">
