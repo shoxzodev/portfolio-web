@@ -3,6 +3,7 @@ import Header from "../components/headers/header";
 import Footer from "../components/footer/footer";
 import headerFeature from "../components/headers/header.feature";
 import Introduction from "../components/sections/introduction/introduction";
+import AboutMe from "../components/sections/aboutme/aboutme";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -18,6 +19,7 @@ document.addEventListener("DOMContentLoaded" , () => {
         root.innerHTML = (`
             ${Header()}
             ${Introduction()}  
+            ${AboutMe()}
             ${Footer()}
         `);
 

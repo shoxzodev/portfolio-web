@@ -33,3 +33,33 @@
         @content;
     }
 }
+
+@mixin pc {
+    @media(max-width:1240px) {
+        @content;
+    }
+}
+
+@mixin pc2 {
+    @media(max-width:1200px) {
+        @content;
+    }
+}
+
+@mixin pc3 {
+    @media(max-width:1140px) {
+        @content;
+    }
+}
+
+@mixin pc4 {
+    @media(max-width:1080px) {
+        @content;
+    }
+}
+
+// @mixin miniPC {
+//     @media(max-width:1140px) {
+//         @content;
+//     }
+// }
