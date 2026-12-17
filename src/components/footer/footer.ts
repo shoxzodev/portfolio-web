@@ -8,7 +8,7 @@ function Footer() {
         if( (index + 1) % 2 !== 0 ) {
             return (
                 `
-                    <li>${item}</li>
+                    <a href='#${item.toLowerCase()}'>${item}</a>
                 `
             )
         }
@@ -18,7 +18,7 @@ function Footer() {
         if( (index + 1) % 2 == 0 ) {
             return (
                 `
-                    <li>${item}</li>
+                    <a href='#${item.toLowerCase()}'>${item}</a>
                 `
             )
         }
@@ -45,12 +45,12 @@ function Footer() {
                 <div class="${style.footer__top__lists}">
                     <h6 class="${style.footer__top__lists__title}">Explore</h6>
                     <div class="${style.footer__top__lists__wrapper}">
-                        <ul>
+                        <nav>
                             ${odd}
-                        </ul>
-                        <ul>
+                        </nav>
+                        <nav>
                             ${even}
-                        </ul>
+                        </nav>
                     </div>
                 </div>
                 <div class="${style.footer__top__socialMedia}">

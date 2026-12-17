@@ -74,11 +74,10 @@
             display: flex;
             border-radius: 8px;
             border: 1px solid #DBE2ED;
-            justify-content: space-between;
+            justify-content: flex-start;
             background: #FFFFFF;
             padding: 8px 12px;
             align-items: center;
-            justify-content: center;
             gap: 10px;
 
             p {

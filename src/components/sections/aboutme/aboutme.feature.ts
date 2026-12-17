@@ -1,7 +1,4 @@
-function aboutMe() {
-    const aboutme__intro = document.getElementById("aboutme__intro") as HTMLParagraphElement;
-
-    function changeTextOrder() {
+function changeTextOrder(aboutme__intro:HTMLParagraphElement) {
         if(window.innerWidth <= 768)
             aboutme__intro.innerHTML= `I'm a Full-Stack Developer passionate about building 
                     modern, scalable and user-focused applications. I work
@@ -23,12 +20,11 @@ function aboutMe() {
                     and database management. I enjoy solving complex problems<br> 
                     and turning ideas into real software.
         `;
-    }
+};
 
-    changeTextOrder()
-    
-    window.onresize = () =>
-        changeTextOrder()
+function aboutMe() {
+    const aboutme__intro = document.getElementById("aboutme__intro") as HTMLParagraphElement;
+    changeTextOrder(aboutme__intro)
 }
 
-export default aboutMe;
+export default { changeTextOrder , aboutMe };

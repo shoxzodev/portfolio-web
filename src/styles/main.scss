@@ -30,8 +30,9 @@
 }
 
 .container {
-    width: 100%;
+    max-width: 1536px;
     padding: 10px 50px;
+    margin: auto;
 
     @include tablet {
         padding: 10px 30px;    
@@ -81,15 +82,16 @@
 .dropList {
     flex-direction: column;
     position: absolute;
-    bottom: -277px;
+    bottom: -274px;
     width: 100%;
     left: 0;
     background: colors.$color-white;
     padding:10px 20px;
     gap: 5px;
+    z-index: 10;
 
     @include mobile {
-        bottom: -319px;
+        bottom: -317px;
     }
 
     &__open {
@@ -99,4 +101,11 @@
     &__close {
         display: none;
     }
+}
+
+
+.active__list {
+    background: colors.$color-primary-light;
+    color: colors.$color-primary !important;
+    transition: 0.3s ease;
 }

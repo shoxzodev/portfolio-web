@@ -1,4 +1,7 @@
+import CodeLogo from "../../icons/code.logo";
 import DevicesLogo from "../../icons/devices.logo";
+import FullStackLogo from "../../icons/fullstack.logo";
+import LayerLogo from "../../icons/layer.logo";
 import WorkflowLogo from "../../icons/workflow.logo";
 import style from "./Aboutme.module.scss";
 
@@ -15,11 +18,11 @@ function AboutMe() {
 
                 <div class="${style.aboutme__skills}">
                     <div class="${style.aboutme__skills__detail}">
-                        <i class="bi bi-code-slash ${style.aboutme__icons}"></i>
+                            ${CodeLogo()}
                         <p>Full-Stack Development</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
-                        <span class="material-symbols-outlined ${style.aboutme__icons}">stacks</span>
+                            ${LayerLogo()}
                     <p>Full-Stack Development</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
@@ -27,7 +30,7 @@ function AboutMe() {
                         <p>Full-Stack Development</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
-                        ${WorkflowLogo()}
+                        ${FullStackLogo()}
                         <p>Full-Stack Development</p>
                     </div>
                 </div>
