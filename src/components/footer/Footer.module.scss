@@ -3,9 +3,12 @@
 
 .footer {
     background: colors.$color-primary-light;
-    display: flex;
-    flex-direction: column;
     border-top: 1px solid rgb(214, 214, 255);
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+    }
 
     &__top {
         display: flex;

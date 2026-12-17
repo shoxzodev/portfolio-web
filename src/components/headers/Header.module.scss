@@ -7,10 +7,10 @@
     top: 0;
     width: 100%;
     z-index: 9999;
+    background: colors.$color-white;
 
     &__position {
         position: relative;
-        background: colors.$color-white;
         display: flex;
         justify-content: space-between;
         align-items: center;

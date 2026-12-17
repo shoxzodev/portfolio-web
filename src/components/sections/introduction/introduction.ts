@@ -4,7 +4,8 @@ import GitHub from "../../icons/github.logo";
 function Introduction() {
     return ( 
         `
-            <section class="container ${style.introduction}" id="home">
+            <section class="${style.introduction}" id="home">
+             <div class="container">
                <button class="${style.introduction__btn}">
                 <div class="${style.introduction__btn__title__square}"></div>
                 <h2 class="${style.introduction__btn__title}">AVAILABLE FOR OPPORTUNITIES</h2>
@@ -68,6 +69,7 @@ function Introduction() {
                 <div class="${style.introduction__left}">
                     <img id="portfolio-img" class="${style.introduction__img}" src="./src/assets/img/portfolio.png" />
                 </div>
+               </div>
                </div>
             </section>
         `

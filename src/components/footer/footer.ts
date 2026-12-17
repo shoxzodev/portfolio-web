@@ -26,7 +26,8 @@ function Footer() {
 
     return (
     `
-        <footer class="${style.footer} container">
+        <footer class="${style.footer}">
+         <div class="container ${style.footer__wrapper}">
             <div class="${style.footer__top}">
                 <div class="${style.footer__top__logo}">
                 <div class="${style.footer__top__logo__wrapper}">
@@ -76,6 +77,7 @@ function Footer() {
                 <p class="${style.footer__bottom__title}">
                     Designed & Developed with passion.
                 </p>
+            </div>
             </div>
         </footer>
     `);
