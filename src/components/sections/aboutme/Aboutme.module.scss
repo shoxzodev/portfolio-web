@@ -7,14 +7,25 @@
     &__title {
         font-size:52px;
         font-weight: 600;
+        
+        @include tablet {
+            font-size:42px;
+        }
+
+        @include laptopMini {
+            font-size: 34px;
+        }
+
+        @include watch {
+            font-size: 28px;
+        }
     }
 
     &__left {
         display: flex;
         flex-direction: column;
         gap: 20px;
-        padding-top: 25px;
-    }
+        padding-top: 25px;    }
 
     &__icons {
         color: #0B5F94;
@@ -25,6 +36,12 @@
         justify-content: space-between;
         align-items: center;
         gap: 20px;
+
+        @include mobile {
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+        }
     }
 
     &__details {
@@ -32,13 +49,26 @@
         font-weight: 400;
         color:#4E5D74;
         line-height: 28px;
+
+        @include tablet {
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        @include laptopMini {
+            font-size: 14px;
+        }
+
+        @include watch{
+            font-size:12px;
+            line-height: 20px;
+        }
     }
 
     &__skills {
         display: grid;
         grid-template-columns: repeat(2 , 1fr);
         gap: 7px;
-        max-width: 490px;
 
         &__detail {
             display: flex;
@@ -53,6 +83,10 @@
 
             p {
                 font-size: 14px;
+
+                @include watch {
+                    font-size: 12px;
+                }
             }
         }
     }
@@ -62,6 +96,10 @@
         border-radius:12px;
         border: 1px solid #DBE2ED;
         box-shadow: 0 15px 30px -10px rgb(203, 203, 203);
+        
+        @include mobile {
+            width: 100%;
+        }
 
         &__footer {
             display: flex;
@@ -120,6 +158,10 @@
 
                     @include pc4 {
                         padding-right: 50px;
+                    }
+
+                    @include tablet {
+                        padding-right: 30px;
                     }
 
                     &:last-child {

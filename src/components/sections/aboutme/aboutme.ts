@@ -4,20 +4,14 @@ import style from "./Aboutme.module.scss";
 
 function AboutMe() {
     return (`
-        <section class="${style.aboutme}">
+        <section class="${style.aboutme}" id="about">
           <div class="container ${style.aboutme__wrapper}">
             <div class="${style.aboutme__left}">
                 <h3 class="${style.aboutme__title}">
                     A Little About Me
                 </h3>
 
-                <p class="${style.aboutme__details}">
-                    I'm a Full-Stack Developer passionate about building modern,<br> 
-                    scalable and user-focused applications. I work across the entire<br> 
-                    development lifecycle, from responsive interfaces to secure APIs<br> 
-                    and database management. I enjoy solving complex problems<br> 
-                    and turning ideas into real software.
-                </p>
+                <p id="aboutme__intro" class="${style.aboutme__details}"></p>
 
                 <div class="${style.aboutme__skills}">
                     <div class="${style.aboutme__skills__detail}">

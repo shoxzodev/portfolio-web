@@ -7,7 +7,7 @@ function Header() {
     const render = lists.map( item => {
         return (
             `
-                <li class="${style.header__list__items}">${item}</li>
+                <a class="${style.header__list__items}" href="#${item.toLowerCase()}">${item}</a>
             `
         )
     }).join("");
@@ -26,9 +26,9 @@ function Header() {
                 </div>
                 
                 <div>
-                    <ul class="${style.header__list}">
+                    <nav class="${style.header__list}">
                         ${render}
-                    </ul>
+                    </nav>
                 </div>
                 
                 <div class="${style.header__contact}">

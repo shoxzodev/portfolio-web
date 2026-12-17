@@ -4,7 +4,7 @@ import GitHub from "../../icons/github.logo";
 function Introduction() {
     return ( 
         `
-            <section class="container ${style.introduction}">
+            <section class="container ${style.introduction}" id="home">
                <button class="${style.introduction__btn}">
                 <div class="${style.introduction__btn__title__square}"></div>
                 <h2 class="${style.introduction__btn__title}">AVAILABLE FOR OPPORTUNITIES</h2>
