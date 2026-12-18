@@ -22,15 +22,15 @@ function AboutMe() {
                     </div>
                     <div class="${style.aboutme__skills__detail}">
                             ${LayerLogo()}
-                    <p>Full-Stack Development</p>
+                    <p>Frontend & Backend</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
                         ${DevicesLogo()}
-                        <p>Full-Stack Development</p>
+                        <p>Web & Mobile Development</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
                         ${WorkflowLogo()}
-                        <p>Full-Stack Development</p>
+                        <p>End-to-End Solutions</p>
                     </div>
                 </div>
             </div>

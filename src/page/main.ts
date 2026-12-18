@@ -5,6 +5,7 @@ import headerFeature from "../components/headers/header.feature";
 import Introduction from "../components/sections/introduction/introduction";
 import AboutMe from "../components/sections/aboutme/aboutme";
 import aboutMe from "../components/sections/aboutme/aboutme.feature";
+import Technologies from "../components/sections/technologies/technologies";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -20,6 +21,7 @@ document.addEventListener("DOMContentLoaded" , () => {
             ${Header()}
             ${Introduction()}  
             ${AboutMe()}
+            ${Technologies()}
             ${Footer()}
         `);
 
