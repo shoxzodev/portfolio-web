@@ -37,12 +37,12 @@ function Introduction() {
                         </p>
                     </div>
                     <div class="${style.introduction__hooks}">
-                        <button class="${style.introduction__project__hook}">
+                        <a href="#projects" class="${style.introduction__project__hook}">
                             <span>
                                 View My Projects
                             </span>
                             <i class="bi bi-arrow-right ${style.introduction__arrow}"></i>
-                        </button>
+                        </a>
                         <button class="${style.introduction__contact__hook}">
                             <span class="material-symbols-outlined ${style.introduction__contact__hook__icon}">mail</span>
     
@@ -57,9 +57,9 @@ function Introduction() {
                            FIND ME ON
                         <p>
                         <div class="${style.introduction__socials__wrapper}">
-                            <button class="${style.introduction__socials__app}">
+                            <a href="https://github.com/shoxzodev" target="_blank" class="${style.introduction__socials__app}">
                                 ${GitHub()}
-                            </button>
+                            </a>
                             <button class="${style.introduction__socials__app}">
                                 in
                             </button>

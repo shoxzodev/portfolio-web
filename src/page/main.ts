@@ -6,6 +6,9 @@ import Introduction from "../components/sections/introduction/introduction";
 import AboutMe from "../components/sections/aboutme/aboutme";
 import aboutMe from "../components/sections/aboutme/aboutme.feature";
 import Technologies from "../components/sections/technologies/technologies";
+import Projects from "../components/sections/projects/projects";
+import projectFeature from "../components/sections/projects/projects.feature";
+import Modal from "../components/modal/moda";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -22,14 +25,15 @@ document.addEventListener("DOMContentLoaded" , () => {
             ${Introduction()}  
             ${AboutMe()}
             ${Technologies()}
+            ${Projects()}
             ${Footer()}
+            ${Modal()}
         `);
 
         // all features:
         headerFeature();
         aboutMe.aboutMe();
-
-        // auto hashing
+        projectFeature();
 
         // const hashing = location.hash;
         window.location.hash = "#home";
