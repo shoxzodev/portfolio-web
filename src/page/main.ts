@@ -9,6 +9,9 @@ import Technologies from "../components/sections/technologies/technologies";
 import Projects from "../components/sections/projects/projects";
 import projectFeature from "../components/sections/projects/projects.feature";
 import Modal from "../components/modal/moda";
+import BuildingSteps from "../components/sections/buildingSteps/building-steps";
+import Experience from "../components/sections/experience/experience";
+import Contact from "../components/sections/contact/contact";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -26,6 +29,9 @@ document.addEventListener("DOMContentLoaded" , () => {
             ${AboutMe()}
             ${Technologies()}
             ${Projects()}
+            ${Experience()}
+            ${BuildingSteps()}
+            ${Contact()}
             ${Footer()}
             ${Modal()}
         `);

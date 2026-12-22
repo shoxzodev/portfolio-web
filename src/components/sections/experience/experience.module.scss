@@ -1,0 +1,220 @@
+@use "../../../styles/breakpoints/breakpoints" as *;
+
+.experience {
+    background: #fff;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        gap: 20%;
+
+        @include pc {
+            gap: 15%;
+        }
+
+        @include pc2 {
+            gap: 10%;
+        }
+
+        @include pc4 {
+            gap: 5%;
+        }
+
+        @include laptopMini{
+            gap:10%;
+        }
+
+        @include mobile {
+            flex-direction: column;
+            gap: 30px;
+        }
+    }
+
+    &__left {
+        &__title {
+            font-size: 48px;
+            color: #17233B;
+            font-weight: 600;
+
+             @include tablet {
+                font-size:42px;
+            }
+
+            @include laptopMini {
+                font-size: 34px;
+            }
+
+            @include watch {
+                font-size: 26px;
+            }
+        }
+
+        &__intro {
+            font-size: 18px;
+            color: #4E5D74;
+            font-weight: 400;
+            line-height: 28px;
+            margin: 15px 0;
+
+            @include laptopMini {
+                font-size: 16px;
+                line-height: 24px;
+                margin: 10px 0;
+            }
+        }
+
+        &__instruction {
+            color: #4E5D74;
+            font-size: 14px;
+            font-weight: 400;
+        }
+    }
+
+    &__right {
+        height: 430px;
+        padding-right: 10px;
+        padding-left: 35px;
+        overflow-y: scroll;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        &__career {
+            background: #FFFFFF;
+            border: 1px solid #DBE2ED;
+            padding: 24px;
+            border-radius: 8px;
+            position: relative;
+
+            &:last-child {
+                .experience__right__career__line {
+                    background: linear-gradient(
+  to bottom,
+  #018ED6 0%,
+  #2098d4 25%,
+  #7bb0ca 20%,
+  rgba(123, 176, 202, 0) 100%
+  );
+                }
+            }
+
+            &__line {
+                background: #018ED6;
+                width: 1px;
+                height: 100%;
+                position: absolute;
+                top: 30px;
+                left: -30px;
+
+                &__wrapper {
+                    position: relative;
+                    height: 100%;
+                    width: 100%;
+                }
+
+                &__circle {
+                    position: absolute;
+                    height: 12px;
+                    width: 12px;
+                    border: 2px solid #018ED6;
+                    border-radius: 50%;
+                    left: -5px;
+                    top: -10px;
+                }
+            }
+
+            &__header {
+                display: flex;
+                justify-content: space-between;
+                
+                @include watch {
+                    flex-direction: column;
+                    gap: 10px;
+                }
+            }
+
+            &__name {
+                color:#0B5F94;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 20px;
+                font-family: "Geist Mono" , sans-serif;
+            }
+
+            &__duration {
+                color: #4E5D74;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 16px;
+                font-family: "Geist Mono" , sans-serif;
+                border: 1px solid #DBE2ED;
+                background: #F8FAFC;
+                border-radius: 8px;
+                padding: 4px 10px;
+            }
+
+            &__title {
+                color: #17233B;
+                font-size: 20px;
+                line-height: 28px;
+                font-weight: 600;
+                margin: 10px 0 5px;
+            }
+
+            &__justified {
+                color: #267483;
+                line-height: 20px;
+                font-weight: 400;
+                font-size: 14px;
+            }
+
+            &__intro {
+                color: #4E5D74;
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 24px;
+                margin: 15px 0;
+            }
+
+            &__status {
+                display: flex;
+                gap: 10px;
+                align-items: center;
+
+                &__title {
+                    &__active {
+                        color:#007A55;
+                    }
+
+                    &__inactive {
+                        color: #0B5F94;
+                    }
+                }
+
+                p {
+                    font-size: 14px;
+                    font-weight: 500;
+                    line-height: 20px;
+                    margin-top: 3px;
+                }
+
+                &__bar {
+                    &__active {
+                        background:#007A55;
+                    }
+
+                    &__inactive {
+                        background: #0B5F94;
+                    }
+                }
+
+
+                div {
+                    height: 7px;
+                    width: 7px;
+                    border-radius: 50%;
+                }
+            }
+        }
+    }
+}

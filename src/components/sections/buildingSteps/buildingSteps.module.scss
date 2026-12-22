@@ -1,0 +1,210 @@
+@use "../../../styles/breakpoints/breakpoints" as *;
+
+.buildingSteps {
+    background: rgb(248, 250, 250);
+    
+    &__title {
+        font-size: 48px;
+        color: #17233B;
+        line-height: 51.7px;
+        font-weight: 600;
+        margin-bottom: 20px;
+        
+        @include tablet {
+            font-size:42px;
+        }
+
+        @include laptopMini {
+            font-size: 34px;
+        }
+
+        @include watch {
+            font-size: 26px;
+        }
+    }
+
+    &__wrapper {
+        position: relative;
+        z-index: 1;
+
+        &__topChild {
+            display: grid;
+            grid-template-columns: repeat(4 , 1fr);
+            gap: 20px;
+
+            @include mobile {
+                grid-template-columns: repeat(1 , 1fr);
+            }
+
+            @include miniMobile {
+                gap: 15px;
+            }
+
+            @include microPhone {
+                gap: 10px;
+            }
+        }
+
+        &__bottomChild {
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            top:23px;
+            z-index: -1;
+            background: linear-gradient(
+    to right,
+  #018ED6 0%,
+  #2098d4 45%,
+  #7bb0ca 80%,
+  rgba(123, 176, 202, 0) 100%
+  );
+
+            @include mobile {
+                height: 95%;
+                width: 2px;
+                left: 20px;
+                background: linear-gradient(
+    to bottom,
+  #018ED6 0%,
+  #2098d4 25%,
+  #7bb0ca 20%,
+  rgba(123, 176, 202, 0) 100%
+  );
+            }
+
+            @include miniMobile {
+                left: 18px;
+            }
+
+            @include microPhone {
+                left: 15px;
+            }
+        }
+    }
+
+    &__details {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        transition: 0.3s ease;
+
+        &:hover .buildingSteps__details__icon {
+            transform: translateY(-5px);
+        }
+
+        &:hover .buildingSteps__details__explaining {
+            border: 1px solid #108fde;
+        }
+
+        @include mobile {
+            flex-direction: row;
+            gap: 10px;
+            justify-content: space-between;
+        }
+
+        &__icon {
+            background: #EAF6FD;
+            border: 1px solid #018ED6;
+            width: 45px;
+            height: 45px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s ease;
+
+            @include miniMobile {
+                width: 40px;
+                height: 40px;
+            }
+
+            @include microPhone {
+                width: 35px;
+                height: 35px;
+            }
+
+            svg {
+                @include miniMobile {
+                    height:20px;
+                    width:20px;
+                }
+            }
+
+            &:hover {
+                transform: translateY(-5px);
+            }
+        }
+
+        &__explaining {
+            background: #fff;
+            padding: 20px;
+            height: 180px; // 195max
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            border: 1px solid #DBE2ED;
+            border-radius: 8px;
+            transition: 0.3s ease;
+
+            &:hover {
+                border: 1px solid #108fde;
+            }
+
+            @include mobile {
+                height: auto;
+                width: 100%;
+            }
+
+        
+            @include pc {
+                padding: 15px 20px 20px 20px;
+            }
+
+            @include tablet {
+                gap: 8px;
+            }
+
+            @include laptopMini {
+                gap: 6px;
+            }
+
+            b {
+                color: #0B5F94;
+                font-size: 14px;
+                font-weight: 400;
+                font-family: "Geist Mono" , sans-serif;
+                line-height: 20px;
+                
+                @include laptopMini {
+                    font-size: 12px;
+                }
+            }
+
+            h5 {
+                font-size: 18px;
+                color: #17233B;
+                font-weight: 600;
+                
+                @include tablet {
+                    font-size: 16px;
+                }
+            }
+
+            p {
+                font-size: 14px;
+                font-weight: 400;
+                color: #4E5D74;
+                line-height: 24px;
+
+                @include pc {
+                    line-height: 20px;
+                }
+
+                @include laptopMini {
+                    font-size: 12px;
+                    line-height: 16px;
+                }
+            }
+        }
+    }
+}
