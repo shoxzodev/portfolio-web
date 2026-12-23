@@ -8,6 +8,19 @@
         display: flex;
         justify-content: space-between;
         gap: 10%;
+        
+        @include tablet {
+            gap: 5%;
+        }
+
+        @include laptopMini {
+            gap: 2%;
+        }
+
+        @include mobile {
+            flex-direction: column;
+            gap: 20px;
+        }
     }
     
     &__left {
@@ -15,6 +28,10 @@
         flex-direction: column;
         gap: 20px;
         padding-top: 50px;
+
+        @include laptopMini {
+            gap: 15px;
+        }
 
         &__availability {
             display: flex;
@@ -48,6 +65,18 @@
         span {
             color: #0B5F94;
         }
+
+        @include tablet {
+            font-size:42px;
+        }
+
+        @include laptopMini {
+            font-size: 34px;
+        }
+
+        @include watch {
+            font-size: 26px;
+        }
     }
 
     &__intro {
@@ -55,12 +84,31 @@
         font-weight: 400;
         color:#4E5D74;
         line-height: 28px;
+
+        @include laptopMini {
+            font-size: 16px;
+            line-height: 25px;
+        }
+
+        @include watch {
+            font-size: 14px;
+            line-height: 20px;
+        }
     }
 
     &__socials {
         display: grid;
         grid-template-columns: repeat(2 , 1fr);
         gap: 10px;
+        max-width: 650px;
+
+        @include mobile {
+            max-width: 100%;
+        }
+
+        @include watch {
+            grid-template-columns: repeat(1 , 1fr);
+        }
 
         &__items {
             display: flex;
@@ -90,8 +138,23 @@
         border: 1px solid #91c9ec;
         border-radius: 16px;
         padding: 32px;
-        width: 80%;
+        width: 60%;
         box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.10);
+
+        @include tablet {
+            padding: 25px;
+        }
+
+        @include laptopMini {
+            padding: 20px;
+            min-width: 400px;
+            max-width: 900px;
+        }
+
+        @include mobile {
+            min-width: 100%;
+            max-width: 100%;
+        }
 
         &__explanation {
             color: #4E5D74;
@@ -99,6 +162,10 @@
             font-size: 14px;
             line-height: 24px;
             margin: 10px 0 20px;
+
+            @include tablet {
+                margin: 8px 0 15px;
+            }
         }
 
         &__top {
@@ -135,6 +202,10 @@
             flex-direction: column;
             gap: 20px;
             
+            @include laptopMini {
+                gap: 15px;
+            }
+
             &__footer {
                 button {
                     background: #0B5F94;
@@ -159,12 +230,25 @@
                     &:hover {
                         background:#073e60;
                     }
+
+                    @include watch {
+                        font-size: 12px;
+                        padding: 12px 18px;
+                    }
                 }
             }
 
             &__top {
                 display: flex;
                 gap: 20px;
+
+                @include laptopMini {
+                    gap: 15px;
+                }
+
+                @include watch {
+                    flex-direction: column;
+                }
             }
 
             &__name {
@@ -206,6 +290,10 @@ input , textarea {
     font-size: 14px;
     line-height: 24px;
     resize:vertical;
+
+    @include laptopMini {
+        width: 100%;
+    }
 
     &:focus {
         outline: 2px solid #0281cf;
