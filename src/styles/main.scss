@@ -230,29 +230,48 @@
 }
 
 .dropList {
+    display: flex;
     flex-direction: column;
     position: absolute;
-    bottom: -274px;
+    top:71px;
     width: 100%;
     left: 0;
     background: colors.$color-white;
     padding:10px 20px;
     gap: 5px;
     z-index: 10;
+    transition: 0.3s ease;
+    overflow: hidden;
+    border-bottom: 1px solid rgb(214, 214, 255);
 
-    @include mobile {
-        bottom: -317px;
+    @include landscape {
+        overflow: auto;
     }
 
     &__open {
-        display: flex;
+        padding:10px 20px;    
+        height: 279px;
+        
+        @include mobile {
+            height: 330px;
+        }
     }
 
     &__close {
-        display: none;
+        height: 0;
+        padding:0 20px;
     }
 }
 
+.color {
+    &__error {
+        color: red;
+    }
+
+    &__success {
+        color: green;
+    }
+}
 
 .active__list {
     background: colors.$color-primary-light;

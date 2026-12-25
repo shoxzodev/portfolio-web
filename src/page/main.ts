@@ -12,6 +12,7 @@ import Modal from "../components/modal/moda";
 import BuildingSteps from "../components/sections/buildingSteps/building-steps";
 import Experience from "../components/sections/experience/experience";
 import Contact from "../components/sections/contact/contact";
+import contactFeature from "../components/sections/contact/contact.feature";
 
 const root = document.getElementById("root") as HTMLDivElement ;
 
@@ -40,6 +41,7 @@ document.addEventListener("DOMContentLoaded" , () => {
         headerFeature();
         aboutMe.aboutMe();
         projectFeature();
+        contactFeature();
 
         // const hashing = location.hash;
         window.location.hash = "#home";

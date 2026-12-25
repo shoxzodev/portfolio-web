@@ -2,7 +2,8 @@ import lists from "../../database/headerList";
 import FullStackLogo from "../icons/fullstack.logo";
 import style from "./Header.module.scss";
 
-function Header() {
+function Header() { 
+
 
     const render = lists.map( item => {
         return (
@@ -39,13 +40,13 @@ function Header() {
                     </select>   
 
 
-                    <button class="${style.header__getInTouchBtn}">
+                    <a href="#contact" class="${style.header__getInTouchBtn}">
                         <span class="${style.header__getInTouchBtn__title}">
                             Get in touch
                         </span>
 
                         <span class="material-symbols-outlined ${style.header__getInTouchBtn__icon}">mail</span>
-                    </button>
+                    </a>
 
                     <button id="menuBtn" class="menuBtn close">
                         <i class="bi bi-list"></i>
@@ -54,13 +55,13 @@ function Header() {
 
                 <ul id="list" class="dropList dropList__close">
                     ${render}
-                    <button class="${style.header__getInTouchBtn} ${style.header__getInTouchBtn__tablet}">
+                    <a href="#contact" id="headerListContactAnchor" class="${style.header__getInTouchBtn} ${style.header__getInTouchBtn__tablet}">
                         <span class="${style.header__getInTouchBtn__title}">
                             Get in touch
                         </span>
 
                         <span class="material-symbols-outlined ${style.header__getInTouchBtn__icon}">mail</span>
-                    </button>
+                    </a>
                 </ul>
               </div>
             </header>

@@ -59,9 +59,9 @@ function Footer() {
                         Connect
                     </h6>
                     <div class="${style.footer__top__socialMedia__wrapper}">
-                        <button class="${style.footer__top__socialMedia__app} ${style.footer__top__socialMedia__app__differ}">
+                        <a target="__blank" href="https://github.com/shoxzodev" class="${style.footer__top__socialMedia__app} ${style.footer__top__socialMedia__app__differ}">
                             ${GitHub()}
-                        </button>
+                        </a>
 
                         <button class="${style.footer__top__socialMedia__app}">
                             in

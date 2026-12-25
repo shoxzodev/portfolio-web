@@ -51,7 +51,7 @@ function Contact() {
                     
                     <div class="${style.contact__right__top}">
                         <button>
-                            <span class="material-symbols-outlined ${style.header__getInTouchBtn__icon}">mail</span>
+                            <span class="material-symbols-outlined ">mail</span>
                         </button>
                         <p>Send a message</p>
                     </div>
@@ -60,31 +60,35 @@ function Contact() {
                         Preview only. Messages aren’t sent or stored.
                     </p>
 
-                    <form class="${style.contact__right__form}">
+                    <form id="submit" class="${style.contact__right__form}" novalidate>
                         <div class="${style.contact__right__form__top}">
                             <div class="${style.contact__right__form__name}">
                                 <label for="user_name">Name</label>
-                                <input type="text" id="user_name" placeholder="Your name">
+                                <input id="user_name" type="text" id="user_name" placeholder="Your name">  
+                                <p></p>
                             </div>
 
                             <div class="${style.contact__right__form__email}">
                                 <label for="user_email">Email</label>
-                                <input type="email" id="user_email" placeholder="Your email address">
+                                <input id="user_email" type="email" id="user_email" placeholder="Your email address">
+                                <p></p>
                             </div>
                         </div>
                         
                         <div class="${style.contact__right__form__subject}">
                             <label for="user_subject">Subject</label>
-                            <input type="text" id="user_subject" placeholder="What is about ?">
+                            <input id="user_subject" type="text" id="user_subject" placeholder="What is about ?">
+                            <p></p>
                         </div>
                         
                         <div class="${style.contact__right__form__details}">
-                            <label for="user_subject__details">Message</label>  
-                            <textarea rows="5" id="user_subject__details" placeholder="Tell me about your idea..."></textarea>
+                            <label for="user_subject_details">Message</label>  
+                            <textarea id="user_subject_details" rows="5" id="user_subject_details" placeholder="Tell me about your idea..."></textarea>
+                            <p></p>
                         </div>
                         
                         <div class="${style.contact__right__form__footer}">
-                            <button type="button">
+                            <button type="submit">
                                 <span> Send Message</span>
                                 <i class="bi bi-arrow-right"></i>
                             </button>

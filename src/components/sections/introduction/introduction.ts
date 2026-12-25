@@ -43,13 +43,13 @@ function Introduction() {
                             </span>
                             <i class="bi bi-arrow-right ${style.introduction__arrow}"></i>
                         </a>
-                        <button class="${style.introduction__contact__hook}">
+                        <a href="#contact" class="${style.introduction__contact__hook}">
                             <span class="material-symbols-outlined ${style.introduction__contact__hook__icon}">mail</span>
     
                             <span>
                                 Contact Me
                             </span>
-                        </button>
+                        </a>
                     </div>
 
                     <div class="${style.introduction__socials}">

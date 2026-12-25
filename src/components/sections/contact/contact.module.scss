@@ -256,6 +256,11 @@
                 flex-direction: column;
                 gap: 6px;
                 width: 100%;
+
+                p {
+                    font-size:14px;
+                    color: red;
+                }
             }
 
             &__email {
@@ -263,18 +268,35 @@
                 flex-direction: column;
                 gap: 6px;
                 width: 100%;
+            
+                p {
+                    font-size: 14px;
+                    color: red;
+
+                }    
             }
 
             &__subject {
                 display: flex;
                 flex-direction: column;
                 gap: 6px;
+                
+                p {
+                    font-size: 14px;
+                    color: red;
+
+                }
             }
 
             &__details {
                 display: flex;
                 flex-direction: column;
                 gap: 6px;
+                
+                p {
+                    font-size: 14px;
+                    color: red;
+                }
             }
         }
     }

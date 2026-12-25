@@ -63,3 +63,9 @@
         @content;
     }
 }
+
+@mixin landscape {
+    @media((min-height:0 ) and (max-height:380px) ) {
+        @content;
+    }
+}

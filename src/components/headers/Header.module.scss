@@ -31,7 +31,7 @@
 
         &:focus {
             border: 1px solid colors.$color-primary;
-            outline: 1px solid colors.$color-primary;
+            outline: 2px solid colors.$color-primary;
             outline-offset: 2.5px;
         }
     }
@@ -85,8 +85,9 @@
     }
 
     &__getInTouchBtn {
+        text-decoration: none;
         background: colors.$color-primary-light;
-        border: 1px solid colors.$color-primary-light;
+        border: 1px solid #91c9ec;
         border-radius: 8px;
         padding:10px;
         display: flex;

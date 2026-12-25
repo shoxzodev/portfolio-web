@@ -48,6 +48,7 @@
             }
 
             &__app {
+                text-decoration: none;
                 cursor: pointer;
                 background: colors.$color-white;
                 border: 1px solid colors.$color-border;
