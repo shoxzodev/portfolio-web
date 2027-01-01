@@ -69,7 +69,7 @@ function headerFeature() {
             list.classList.replace("dropList__open" , "dropList__close")
     }
     
-    headerListContactAnchor.onclick = (e:MouseEvent) => {
+    headerListContactAnchor.onclick = () => {
         const status = "close";
         menuBtnStatusChanging(status);
         list.classList.replace("dropList__open" , "dropList__close");
