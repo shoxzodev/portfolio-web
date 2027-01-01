@@ -1,25 +1,29 @@
-import GitHub from "../../icons/github.logo";
-import TelegramIcon from "../../icons/telegram.icon";
-import style from "./contact.module.scss";
+import GitHub from "../../icons/github.logo"
+import TelegramIcon from "../../icons/telegram.icon"
+import i18n from "../../../i18n/i18n"
+import style from "./contact.module.scss"
 
 function Contact() {
+    i18n.t.bind(i18n);
+    const translate = async (lang:string) => await i18n.changeLanguage(lang);
+    translate(localStorage.getItem("lang") as string);
 
     return (`
         <section class="${style.contact}" id="contact">
             <div class="container ${style.contact__wrapper}">
                 <div class="${style.contact__left}">
                     <h6 class="${style.contact__left__title}">
-                        Have an Idea? <span>Let's Build Something Great.</span>
+                        ${i18n.t('section.contact.title')}<span>${i18n.t('section.contact.highlight')}</span>
                     </h6>
 
                     <p class="${style.contact__left__intro}">
-                        I'm always interested in challenging projects, innovative ideas and opportunities to build meaningful digital products.
+                        ${i18n.t('section.contact.description')}
                     </p>
                     
                     <div>
                         <button class="${style.contact__left__availability}">
                             <div class="${style.contact__left__availability__round}"></div>
-                            <p>Available for opportunities</p>
+                            <p>${i18n.t('section.contact.status')}</p>
                         </button>
                     </div>
 
@@ -53,43 +57,43 @@ function Contact() {
                         <button>
                             <span class="material-symbols-outlined ">mail</span>
                         </button>
-                        <p>Send a message</p>
+                        <p>${i18n.t('section.contact.form.title')}</p>
                     </div>
 
                     <p class="${style.contact__right__explanation}">
-                        Preview only. Messages aren’t sent or stored.
+                        ${i18n.t('section.contact.form.note')}
                     </p>
 
                     <form id="submit" class="${style.contact__right__form}" novalidate>
                         <div class="${style.contact__right__form__top}">
                             <div class="${style.contact__right__form__name}">
-                                <label for="user_name">Name</label>
-                                <input id="user_name" type="text" id="user_name" placeholder="Your name">  
+                                <label for="user_name">${i18n.t('section.contact.form.name.label')}</label>
+                                <input id="user_name" type="text" id="user_name" placeholder="${i18n.t('section.contact.form.name.placeholder')}">  
                                 <p></p>
                             </div>
 
                             <div class="${style.contact__right__form__email}">
-                                <label for="user_email">Email</label>
-                                <input id="user_email" type="email" id="user_email" placeholder="Your email address">
+                                <label for="user_email">${i18n.t('section.contact.form.email.label')}</label>
+                                <input id="user_email" type="email" id="user_email" placeholder="${i18n.t('section.contact.form.email.placeholder')}">
                                 <p></p>
                             </div>
                         </div>
                         
                         <div class="${style.contact__right__form__subject}">
-                            <label for="user_subject">Subject</label>
-                            <input id="user_subject" type="text" id="user_subject" placeholder="What is about ?">
+                            <label for="user_subject">${i18n.t('section.contact.form.subject.label')}</label>
+                            <input id="user_subject" type="text" id="user_subject" placeholder="${i18n.t('section.contact.form.subject.placeholder')}">
                             <p></p>
                         </div>
                         
                         <div class="${style.contact__right__form__details}">
-                            <label for="user_subject_details">Message</label>  
-                            <textarea id="user_subject_details" rows="5" id="user_subject_details" placeholder="Tell me about your idea..."></textarea>
+                            <label for="user_subject_details">${i18n.t('section.contact.form.message.label')}</label>  
+                            <textarea id="user_subject_details" id="user_subject_details" placeholder="${i18n.t('section.contact.form.message.placeholder')}"></textarea>
                             <p></p>
                         </div>
                         
                         <div class="${style.contact__right__form__footer}">
                             <button type="submit">
-                                <span> Send Message</span>
+                                <span>${i18n.t('section.contact.form.button')}</span>
                                 <i class="bi bi-arrow-right"></i>
                             </button>
                         </div>

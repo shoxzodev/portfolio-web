@@ -1,15 +1,14 @@
-import style from "./projects.module.scss";
+import i18n from "../../../i18n/i18n"
+import style from "./projects.module.scss"
+import najotAdminPanel from "../../../assets/img/najot-admin-panel.png"
 
 function Projects() {
 
-const projectDetails = [ 
-    "Student management",
-    "Course management",
-    "Teacher management",
-    "Administrative workflows",
-    "REST APIs",
-    "Database management"
-];
+i18n.t.bind(i18n);
+const translate = async (language:string) => await i18n.changeLanguage(language); 
+translate(localStorage.getItem("lang") as string);
+
+const projectDetails:any = i18n.t('section.projects.project.keyfeatures' , { returnObjects:true});
 
 const NajotEduUsedTechnologies = ["React" , "JavaScript" , "TypesScript" , "NestJs" , "PostgreSQL" , "Redis" ];
 
@@ -59,17 +58,17 @@ const evenList = objectDetails.even.map((item:string) => {
         `
             <section class="${style.section}" id="projects">
                 <div class="container">
-                    <h4 class="${style.section__title}">Featured Projects</h4>
-                    <p class="${style.section__description}">A selection of projects showcasing my development skills.</p>
+                    <h4 class="${style.section__title}">${i18n.t('section.projects.title')}</h4>
+                    <p class="${style.section__description}">${i18n.t('section.projects.description')}</p>
                     <div class="${style.section__wrapper}">
                         <div class="${style.section__left}">
-                            <img src="./src/assets/img/najot-admin-panel.png"  alt="project picture"/>
+                            <img src="${najotAdminPanel}"  alt="project picture"/>
                             <p>
-                                Najot Education CRM · Admin panel screenshot
+                                ${i18n.t('section.projects.project.preview')}
                             </p>
                             <button id="project-najotedu"> 
                                 <span>
-                                    Expand dashboard
+                                    ${i18n.t('section.projects.project.fullView')}
                                 </span>
                                 <i class="bi bi-arrow-up-right"></i>
                             </button>
@@ -77,19 +76,16 @@ const evenList = objectDetails.even.map((item:string) => {
 
                         <div class="${style.section__right}">
                             <p class="${style.section__right__preTitle}">
-                                PROJECT 01 / FEATURED
+                                ${i18n.t('section.projects.project.label')}
                             </p>
                             <h4 class="${style.section__right__title}">
-                                Najot Education CRM
+                                ${i18n.t('section.projects.project.title')}
                             </h4>
                             <p class="${style.section__right__afterTitle}">
-                                Education Management / CRM
+                                ${i18n.t('section.projects.project.category')}
                             </p>
                             <p class="${style.section__right__description}">
-                               
-                                A comprehensive CRM platform for managing educational center
-                                operations, students, courses, teachers and administrative 
-                                workflows.
+                               ${i18n.t('section.projects.project.overview')}
                             </p>
 
                             <nav class="${style.section__right__projectDetails}">

@@ -2,6 +2,11 @@
 
 .experience {
     background: #fff;
+    padding: 60px 0;
+    
+    @include laptopMini {
+        padding: 40px 0;
+    }
 
     &__wrapper {
         display: flex;
@@ -37,7 +42,11 @@
     &__left {
 
         padding-top: 30px;
-        
+            
+        @include mobile {
+            padding-top: 0;
+        }
+
         &__title {
             font-size: 48px;
             color: #17233B;

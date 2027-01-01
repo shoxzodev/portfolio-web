@@ -1,24 +1,36 @@
-import lists from "../../database/headerList";
 import FullStackLogo from "../icons/fullstack.logo";
 import GitHub from "../icons/github.logo";
 import style from "./Footer.module.scss";
+import i18n from "../../i18n/i18n"
 
 function Footer() {
-    const odd = lists.map( (item , index) => {
+    i18n.t.bind(i18n);
+
+    async function translate(lang:string) {
+        await i18n.changeLanguage(lang)
+    }
+
+    translate(localStorage.getItem("lang") as string);
+
+    const sectionLinks = i18n.t('sectionLinks' , {
+        returnObjects:true
+    }) as { title:string , link:string }[];
+
+    const odd = sectionLinks.map( (item , index) => {
         if( (index + 1) % 2 !== 0 ) {
             return (
                 `
-                    <a href='#${item.toLowerCase()}'>${item}</a>
+                    <a href='#${item.link.toLowerCase()}'>${item.title}</a>
                 `
             )
         }
     }).join("");
 
-    const even = lists.map( (item , index) => {
+    const even = sectionLinks.map( (item , index) => {
         if( (index + 1) % 2 == 0 ) {
             return (
                 `
-                    <a href='#${item.toLowerCase()}'>${item}</a>
+                    <a href='#${item.link.toLowerCase()}'>${item.title}</a>
                 `
             )
         }
@@ -37,15 +49,15 @@ function Footer() {
                         <span class="${style.footer__top__preName}">STACK</span>
                     </span>
                 </div>
-                    <h6 class="${style.footer__top__lists__title} ${style.footer__top__logo__name}">Full-Stack Developer</h6>
-                    <p class="${style.footer__top__texts}">
-                        Building digital products from frontend to 
-                        <span>backend.<span>
+                    <h6 id="footer-title" class="${style.footer__top__lists__title} ${style.footer__top__logo__name}">${i18n.t('footer.title')}</h6>
+                    <p id="footer-explanation" class="${style.footer__top__texts}">
+                        ${i18n.t('footer.explanation.first')} 
+                        <span>${i18n.t('footer.explanation.second')}<span>
                     </p>
                 </div>
                 <div class="${style.footer__top__lists}">
-                    <h6 class="${style.footer__top__lists__title}">Explore</h6>
-                    <div class="${style.footer__top__lists__wrapper}">
+                    <h6 id="footer-explore" class="${style.footer__top__lists__title}">${i18n.t('footer.explore')}</h6>
+                    <div id="footer-link" class="${style.footer__top__lists__wrapper}">
                         <nav>
                             ${odd}
                         </nav>
@@ -55,8 +67,8 @@ function Footer() {
                     </div>
                 </div>
                 <div class="${style.footer__top__socialMedia}">
-                    <h6 class="${style.footer__top__lists__title}">
-                        Connect
+                    <h6 id="footer-connect" class="${style.footer__top__lists__title}">
+                        ${i18n.t('footer.connect')}
                     </h6>
                     <div class="${style.footer__top__socialMedia__wrapper}">
                         <a target="__blank" href="https://github.com/shoxzodev" class="${style.footer__top__socialMedia__app} ${style.footer__top__socialMedia__app__differ}">
@@ -71,11 +83,11 @@ function Footer() {
                 </div>
             </div>
             <div class="${style.footer__bottom}">
-                <p class="${style.footer__bottom__title}">
-                    © 2026 SD. All rights reserved.
+                <p id="footer-license-year" class="${style.footer__bottom__title}">
+                    ${i18n.t('footer.license.year')}
                 <p>
-                <p class="${style.footer__bottom__title}">
-                    Designed & Developed with passion.
+                <p id="footer-license-explanation" class="${style.footer__bottom__title}">
+                   ${i18n.t('footer.license.explanation')}
                 </p>
             </div>
             </div>

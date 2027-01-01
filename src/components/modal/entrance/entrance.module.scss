@@ -1,0 +1,62 @@
+@use "../../../styles/base/base" as colors;
+@use "../../../styles//breakpoints/breakpoints" as *;
+
+.entrance {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+
+    svg {
+        height:200px;
+        width:200px;
+        
+        @include tablet {
+            height:180px;
+            width:180px;
+        }
+
+        @include laptopMini {
+            height:150px;
+            width:150px;
+        }
+
+        @include miniMobile {
+            height: 120px;
+            width: 120px;
+        }
+
+        @include watch {
+            height:100px;
+            width:100px;
+        }
+
+    }
+
+    &__title {
+        font-size: 48px;
+        color: black;
+        font-weight: 600;
+
+        &__aftername {
+            color: colors.$color-primary;
+        }
+        
+        @include tablet {
+            font-size: 45px;
+        }
+
+        @include laptopMini {
+            font-size: 42px;
+        }
+
+        @include miniMobile {
+            font-size: 38px;
+        }
+
+        @include watch {
+            font-size: 35px;
+        }
+    }
+}

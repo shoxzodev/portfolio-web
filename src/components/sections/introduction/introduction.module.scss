@@ -16,6 +16,10 @@
         padding-top: 100px;
     }
 
+    @include microPhone {
+        padding-bottom: 30px;
+    }
+
     @include watch {
         padding-bottom: 0;
     }

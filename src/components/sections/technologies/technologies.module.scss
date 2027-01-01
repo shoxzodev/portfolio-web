@@ -5,6 +5,18 @@
     background: #fff;
     padding: 120px 0;
 
+    @include laptopMini {
+        padding: 80px 0;
+    }
+
+    @include mobile {
+        padding: 60px 0;
+    }
+
+    @include microPhone {
+        padding:  30px 0;
+    }
+
     &__wrapper {
         display: grid;
         gap: 20px;

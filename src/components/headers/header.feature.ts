@@ -1,4 +1,4 @@
-import aboutmeFeature from "../sections/aboutme/aboutme.feature";
+import aboutmeFeature from "../sections/aboutme/aboutme.feature"
 
 function headerFeature() {
     const menuBtn = document.getElementById("menuBtn") as HTMLButtonElement;
@@ -7,21 +7,50 @@ function headerFeature() {
     const anchorList = document.querySelectorAll(".nav__lists");
     const dropList = document.querySelector(".dropList") as HTMLUListElement;
     const headerListContactAnchor = document.getElementById("headerListContactAnchor") as HTMLAnchorElement;
+    const selectLanguage = document.getElementById("select-language") as HTMLSelectElement;
+    const language = localStorage.getItem("lang") as string;
+    const getInTouch = document.getElementById("getInTouchBtn") as HTMLAnchorElement;
+
+    getInTouch!.onclick = () => {
+        anchorList.forEach(item => {
+            let anchorItem = item as HTMLAnchorElement;
+            
+            anchorItem.classList.remove("active__list");
+
+            if(anchorItem.dataset.href == "contact")
+                anchorItem.classList.add("active__list");
+        }
+        )
+    }
+
+    if(!language) {
+        selectLanguage.value = "en";
+        localStorage.setItem("lang" , "en");
+    } else
+        selectLanguage.value = language;
+
+    selectLanguage!.onchange = (e) => {
+        const selectInput = e.currentTarget as HTMLSelectElement;
+        localStorage.setItem("lang" , selectInput.value);
+        window.location.reload();
+    }
 
     headerNav!.onclick = (e:MouseEvent) => {
         const el = e.target as HTMLAnchorElement;
-        makeActiveList(el);
+        makeActiveList(el , anchorList , "");
     }
 
-    function makeActiveList(el:HTMLAnchorElement) {
-        anchorList.forEach(item => {
+    function makeActiveList(el:HTMLAnchorElement , anchorLists:NodeListOf<Element> , contactInfo:string) {
+        anchorLists.forEach(item => {
             const anchorEl = item as HTMLAnchorElement;
-
             anchorEl.classList.remove("active__list")
-
             if(el.dataset.href == anchorEl.dataset.href)
                 anchorEl.classList.add("active__list");
         });
+
+        if ( contactInfo == "headerListContactAnchor" ) {
+            anchorList[anchorList.length - 1].classList.add("active__list");
+        }
     }
 
     function menuBtnStatusChanging(status: "open" | "close") {
@@ -33,13 +62,12 @@ function headerFeature() {
         const innerElement = e.target as HTMLAnchorElement;
         const status = "close";
 
-        makeActiveList(innerElement);
+        makeActiveList(innerElement , anchorList , innerElement.id);
         menuBtnStatusChanging(status);
-        
+
         if(innerElement.classList.contains("nav__lists"))
             list.classList.replace("dropList__open" , "dropList__close")
     }
-
     
     headerListContactAnchor.onclick = (e:MouseEvent) => {
         const status = "close";
@@ -47,11 +75,22 @@ function headerFeature() {
         list.classList.replace("dropList__open" , "dropList__close");
     }
 
+    // cjanging some active lists:
     menuBtn!.onclick = () => {
         const status = menuBtn.classList.contains("open") ? "close" : "open";
         menuBtnStatusChanging(status);
         status == "open" ? list.classList.replace("dropList__close" , "dropList__open") : list.classList.replace("dropList__open" , "dropList__close"); 
 
+
+        anchorList.forEach(item => {
+            const navItem = item as HTMLAnchorElement;
+            const anchor = location.hash.slice(1);
+
+            if(anchor == navItem.dataset.href)
+                navItem.classList.add("active__list")
+
+            console.log(anchor)
+         });
     }
 
     window.onresize = () => {

@@ -5,6 +5,18 @@
     background: rgb(248, 250, 250);
     padding-bottom: 120px;
 
+    @include laptopMini {
+        padding-bottom: 80px;
+    }
+
+    @include mobile {
+        padding-bottom: 60px;
+    }
+
+    @include microPhone {
+        padding-bottom: 30px;
+    }
+
     &__title {
         font-size:52px;
         font-weight: 600;
@@ -76,6 +88,10 @@
         display: grid;
         grid-template-columns: repeat(2 , 1fr);
         gap: 7px;
+
+        @include watch {
+            grid-template-columns: repeat(1, 1fr);
+        }
 
         &__detail {
             display: flex;

@@ -1,30 +1,33 @@
+import i18n from "../../../i18n/i18n"
+
 function changeTextOrder(aboutme__intro:HTMLParagraphElement) {
+        i18n.t.bind(i18n);
+
+        const translate = async (language:string) => await i18n.changeLanguage(language);
+        translate(localStorage.getItem("lang") as string);
+
         if(window.innerWidth <= 768)
-            aboutme__intro.innerHTML= `I'm a Full-Stack Developer passionate about building 
-                    modern, scalable and user-focused applications. I work
-                    across the entire development lifecycle, from responsive
-                    interfaces to  secure APIs and database management.
-                    I enjoy solving complex problems and turning ideas into real software.`;
+            aboutme__intro.innerHTML= `${i18n.t('section.aboutme.description.default')}`;
         
         else if( window.innerWidth <= 800 )
-            aboutme__intro.innerHTML= `I'm a Full-Stack Developer passionate about building<br> 
-                    modern, scalable and user-focused applications. I work<br> 
-                    across the entire development lifecycle, from responsive <br>
-                    interfaces to  secure APIs and database management. <br>
-                    I enjoy solving complex problems and turning ideas into real software.`;
+            aboutme__intro.innerHTML= `${i18n.t('section.aboutme.description.800.first')}<br> 
+                    ${i18n.t('section.aboutme.description.800.second')}<br> 
+                    ${i18n.t('section.aboutme.description.800.third')}<br>
+                    ${i18n.t('section.aboutme.description.800.fourth')}<br>
+                    ${i18n.t('section.aboutme.description.800.fifth')}`;
         else 
             aboutme__intro.innerHTML = `
-                 I'm a Full-Stack Developer passionate about building modern,<br> 
-                    scalable and user-focused applications. I work across the entire<br> 
-                    development lifecycle, from responsive interfaces to secure APIs<br> 
-                    and database management. I enjoy solving complex problems<br> 
-                    and turning ideas into real software.
+                    ${i18n.t('section.aboutme.description.else.first')}<br> 
+                    ${i18n.t('section.aboutme.description.else.second')}<br> 
+                    ${i18n.t('section.aboutme.description.else.third')}<br> 
+                    ${i18n.t('section.aboutme.description.else.fourth')}<br> 
+                    ${i18n.t('section.aboutme.description.else.fifth')}
         `;
 };
 
 function aboutMe() {
     const aboutme__intro = document.getElementById("aboutme__intro") as HTMLParagraphElement;
-    changeTextOrder(aboutme__intro)
+    changeTextOrder(aboutme__intro);
 }
 
 export default { changeTextOrder , aboutMe };

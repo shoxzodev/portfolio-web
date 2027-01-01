@@ -18,7 +18,7 @@ function contactFeature() {
         };
 
         const inputValueArray = ["user_name" , "user_email" , "user_subject" , "user_subject_details"];
-        const schema = validationSchema.safeParse(inputValueObject);
+        const schema = validationSchema().safeParse(inputValueObject);
 
         if(!schema.error)
             return inputValueArray.forEach(item => {

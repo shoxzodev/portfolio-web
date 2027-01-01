@@ -1,16 +1,21 @@
 import CodeLogo from "../../icons/code.logo";
-import DevicesLogo from "../../icons/devices.logo";
-import LayerLogo from "../../icons/layer.logo";
-import WorkflowLogo from "../../icons/workflow.logo";
-import style from "./Aboutme.module.scss";
+import DevicesLogo from "../../icons/devices.logo"
+import LayerLogo from "../../icons/layer.logo"
+import WorkflowLogo from "../../icons/workflow.logo"
+import i18n from "../../../i18n/i18n"
+import style from "./Aboutme.module.scss"
 
 function AboutMe() {
-    return (`
+    i18n.t.bind(i18n);
+    const translate = async(language:string) => await i18n.changeLanguage(language);  
+    translate(localStorage.getItem("lang") as string);
+
+    return (`   
         <section class="${style.aboutme}" id="about">
           <div class="container ${style.aboutme__wrapper}">
             <div class="${style.aboutme__left}">
                 <h3 class="${style.aboutme__title}">
-                    A Little About Me
+                    ${i18n.t('section.aboutme.title')}
                 </h3>
 
                 <p id="aboutme__intro" class="${style.aboutme__details}"></p>
@@ -18,19 +23,19 @@ function AboutMe() {
                 <div class="${style.aboutme__skills}">
                     <div class="${style.aboutme__skills__detail}">
                             ${CodeLogo()}
-                        <p>Full-Stack Development</p>
+                        <p>${i18n.t('section.aboutme.skills.full-stack')}</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
                             ${LayerLogo()}
-                    <p>Frontend & Backend</p>
+                    <p>${i18n.t('section.aboutme.skills.frontend&backend')}</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
                         ${DevicesLogo()}
-                        <p>Web & Mobile Development</p>
+                        <p>${i18n.t('section.aboutme.skills.web&mobile')}</p>
                     </div>
                     <div class="${style.aboutme__skills__detail}">
                         ${WorkflowLogo()}
-                        <p>End-to-End Solutions</p>
+                        <p>${i18n.t('section.aboutme.skills.end-to-end')}</p>
                     </div>
                 </div>
             </div>
@@ -40,7 +45,7 @@ function AboutMe() {
                 <div class="${style.aboutme__codeTablet__header}">
                     <div class="${style.aboutme__codeTablet__header__left}">
                         <div class="${style.aboutme__codeTablet__header__circle}"></div>
-                        <h3 class="${style.aboutme__codeTablet__header__title}">DEVELOPER WORKSPACE</h3>
+                        <h3 class="${style.aboutme__codeTablet__header__title}">${i18n.t('section.aboutme.workspace')}</h3>
                     </div>
                     <h3 class="${style.aboutme__codeTablet__header__src}">~ / src</h3>
                 </div>
@@ -64,7 +69,7 @@ function AboutMe() {
                     </ul>
                 </div>
                 <div class="${style.aboutme__codeTablet__footer}">
-                    <h3>Code example</h3>
+                    <h3>${i18n.t('section.aboutme.codeExample')}</h3>
                     <p>TypeScript</p>
                 </div>
             </div>

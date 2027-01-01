@@ -1,0 +1,210 @@
+{
+    "getInTouch":"Get in touch",
+    "sectionLinks": [ 
+        {
+            "title":"Home",
+            "link":"home"
+        },
+        {
+            "title":"About",
+            "link":"about"
+        },
+        {
+            "title":"Skills",
+            "link":"skills"
+        },
+        {
+            "title":"Projects",
+            "link":"projects"
+        },
+        {
+            "title":"Experience",
+            "link":"experience"
+        },
+        {
+            "title":"Contact",
+            "link":"contact"
+        }
+    ],
+    "modal": {
+        "title":"Najot Education CRM preview",
+        "close":"close"
+    },
+    "footer": {
+        "title":"Full-Stack Developer",
+        "explanation": {
+            "first":"Building digital products from frontend",
+            "second":"to backend"
+        },
+        "explore":"Explore",
+        "connect":"Connect",
+        "license": {
+            "year":"© 2026 SD. All rights reserved.",
+            "explanation":"Designed & Developed with passion."
+        }
+    },
+    "section": {
+        "intro": {
+            "available":"available for opportunities",
+            "title": {
+                "first":"Building Digital",
+                "second":"Products",
+                "third":"From",
+                "fourth":"Frontend to Backend."
+            },
+            "proffession":"Full-Stack Developer.",
+            "isDone": {
+                "first":"I build scalable web applications, intuitive user",
+                "second":"interfaces, and reliable backend systems."
+            },
+            "viewProjects":"View My Projects",
+            "contact":"Contact me",
+            "find":"FIND ME ON"
+        },
+        "aboutme": {
+            "title":"A Little About Me",
+            "description": {
+                "default":"I'm a Full-Stack Developer passionate about building modern, scalable and user-focused applications. I work across the entire development lifecycle, from responsive interfaces to secure APIs and database management. I enjoy solving complex problems and turning ideas into real software.",
+                "800": {
+                    "first":"I'm a Full-Stack Developer passionate about building",
+                    "second":"modern, scalable and user-focused applications. I work",
+                    "third":"across the entire development lifecycle, from responsive",
+                    "fourth":"interfaces to  secure APIs and database management.",
+                    "fifth":"I enjoy solving complex problems and turning ideas into real software."
+                },
+                "else": {
+                    "first":"I'm a Full-Stack Developer passionate about building modern,",
+                    "second":"scalable and user-focused applications. I work across the entire",
+                    "third":"development lifecycle, from responsive interfaces to secure APIs",
+                    "fourth":"and database management. I enjoy solving complex problems",
+                    "fifth":"and turning ideas into real software."
+                }
+            },
+            "skills": {
+                "full-stack":"Full-Stack Development",
+                "frontend&backend":"Frontend & Backend",
+                "web&mobile":"Web & Mobile Development",
+                "end-to-end":"End-to-End Solutions"
+            },
+            "workspace":"DEVELOPER WORKSPACE",
+            "codeExample":"Code example"
+        },
+
+    "technologies": {
+        "title":"Technologies & Tools",
+        "details": {
+            "frontend":"Frontend",
+            "tool&info":"Tools & Infrastructure",
+            "backend":"Backend",
+            "databases":"Databases",
+            "mobile":"Mobile"
+        }
+      },
+
+    "projects":{
+        "title":"Featured Projects",
+        "description":"A selection of projects showcasing my development skills.",
+        "project": {
+            "preview":"Najot Education CRM · Admin panel screenshot",
+            "fullView":"Expand dashboard",
+            "label":"PROJECT 01 / FEATURED",
+            "title":"Najot Education CRM",
+            "category":"Education Management / CRM",
+            "overview":"A comprehensive CRM platform for managing educational center operations, students, courses, teachers and administrative workflows.",
+            "keyfeatures": [ 
+                    "Student management",
+                    "Course management",
+                    "Teacher management",
+                    "Administrative workflows",
+                    "REST APIs",
+                    "Database management"
+            ]
+        }
+      },
+
+    "experience":{
+        "title":"My Journey",
+        "explanation":"My education and focused path into full-stack development.",
+        "preview":"Scroll the timeline to view all milestones.",
+        "carrerList":[
+        {
+            "name":"01 / PROFESSIONAL COURSE",
+            "duration":"10 MONTH INTENSIVE",
+            "title":"Full-Stack Development",
+            "justification":"Training provider not specified",
+            "intro":"Completed an intensive 10-month program focused on building full-stack web applications across frontend, backend and database development.",
+            "status":true
+        },
+        {
+            "name":"02 / HIGHER EDUCATION",
+            "duration":"BACHELOR’S DEGREE",
+            "title":"Bachelor’s Degree",
+            "justification":"Tashkent University of Information Technology",
+            "intro":"Completed a bachelor’s degree and built a strong academic foundation for continued professional and technical growth.",
+            "status":true
+        },
+        {
+            "name":"03 / HIGHER EDUCATION",
+            "duration":"CURRENT",
+            "title":"Master’s Degree",
+            "justification":"Tashkent University of Information Technology",
+            "intro":"Currently pursuing a master’s degree while continuing to develop practical software engineering skills.",
+            "status":false
+        }
+    ]
+        
+    },
+    
+    "buildingSteps":{
+        "title":"How I Build Products",
+        "steps": [ 
+        {
+            "step":"step 01",
+            "title":"Planning & Architecture",
+            "details": "Understanding requirements and designing scalable application architecture.",
+            "icon":"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' width='25' height='25' fill='none'><rect width='48' height='48' fill='#EAF4FC'/><g stroke='#0B5F94' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><rect x='19' y='9' width='10' height='8' rx='1'/><rect x='9' y='31' width='10' height='8' rx='1'/><rect x='29' y='31' width='10' height='8' rx='1'/><path d='M24 17v7M14 31v-7h20v7'/></g></svg>"
+        },
+        {
+            "step":"step 02",
+            "title":"UI Development",
+            "details":"Building responsive, accessible and reusable interfaces.",
+            "icon":"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' width='25' height='25' fill='none'><rect width='48' height='48' fill='#EAF4FC'/><g stroke='#0B5F94' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><rect x='8' y='9' width='32' height='30' rx='2'/><path d='M8 18h32M19 18v21'/></g></svg>"
+        },
+        {
+            "step":"step 03",
+            "title":"Backend Development",
+            "details": "Creating APIs, implementing business logic and integrating databases.",
+            "icon":"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' width='25' height='25' fill='none'><rect width='48' height='48' fill='#EAF4FC'/><g stroke='#0B5F94' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='24' cy='14' rx='13' ry='5'/><path d='M11 14v20c0 2.8 5.8 5 13 5s13-2.2 13-5V14'/><path d='M11 24c0 2.8 5.8 5 13 5s13-2.2 13-5'/></g></svg>"
+        },
+        {
+            "step":"step 01",
+            "title":"Deployment & Optimization",
+            "details":"Testing, performance optimization,Docker and cloud deployment.",
+            "icon":"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' width='25' height='25' fill='none'><rect width='48' height='48' fill='#EAF4FC'/><g stroke='#0B5F94' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'><path d='M15 33a7 7 0 0 1-1.2-13.9A10 10 0 0 1 33.2 17.5 8 8 0 0 1 33 33'/><path d='M24 38V25M19 29.5l5-5 5 5'/></g></svg>"
+        }
+       ]
+    },
+    
+    "contact": {
+    "title": "Have an Idea?",
+    "highlight": "Let's Build Something Great.",
+    "description": "I'm always interested in challenging projects, innovative ideas and opportunities to build meaningful digital products.",
+    "status": "Available for opportunities",
+    "form": {
+        "title": "Send a message",
+        "note": "Preview only. Messages aren’t sent or stored.",
+        "name": { "label": "Name", "placeholder": "Your name" },
+        "email": { "label": "Email", "placeholder": "Your email address" },
+        "subject": { "label": "Subject", "placeholder": "What is it about?" },
+        "message": { "label": "Message", "placeholder": "Tell me about your idea..." },
+        "errors": {
+            "required": "At least 1 character is required",
+            "email": "Invalid email address",
+            "maximum":"Maximum 100 character is allowed"
+        },
+        "button": "Send Message"
+    }
+    }
+
+    }
+}
