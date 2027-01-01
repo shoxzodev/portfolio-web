@@ -1,4 +1,5 @@
 import i18n from "../../i18n/i18n"
+import najotEduAdminPannel from "../../assets/img/najot-admin-panel.png"
 
 function Modal() {
     i18n.t.bind(i18n);
@@ -14,7 +15,7 @@ function Modal() {
                         <button id="closeModal">${i18n.t("modal.close")}</button>
                     </div>
                     <div class="modal-position__info__footer">
-                        <img src="./src/assets/img/najot-admin-panel.png" alt="">
+                        <img src="${najotEduAdminPannel}" alt="crm preview">
                     </div>
                 </div>
         <div>    
